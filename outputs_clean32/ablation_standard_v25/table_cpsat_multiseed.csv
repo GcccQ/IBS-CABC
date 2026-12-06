@@ -1,0 +1,4 @@
+﻿scale,instances,seeds_per_instance,full_mean_tc,wo_cpsat_mean_tc,relative_improvement_pct,ci95_low_pct,ci95_high_pct,wilcoxon_p,inst_W_T_L,solver_time_share_pct,module_time_share_pct
+J100,20,10,116832.14,116842.88,0.0092,-0.053,0.0703,0.6215133666992188,13/0/7,0.886,1.725
+J250,20,5,288765.41,289015.35,0.0865,0.0287,0.1643,0.0042209625244140625,16/0/4,2.585,3.532
+J500,20,5,630031.51,635738.46,0.8977,0.649,1.1702,1.9073486328125e-06,20/0/0,23.843,24.863

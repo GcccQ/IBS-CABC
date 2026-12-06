@@ -1,0 +1,5 @@
+﻿scale,full_runs,activated_runs,activation_rate_pct,mean_gain_tc_all,mean_gain_pct_all,mean_gain_tc_activated,mean_gain_pct_activated,max_gain_tc
+J100,200,18,9.0,1.86,0.0016,20.72,0.0173,55
+J250,100,14,14.0,8.91,0.003,63.64,0.0215,150
+J500,100,14,14.0,22.17,0.0037,158.36,0.0265,458
+J1000,100,6,6.0,15.43,0.001,257.17,0.0162,625
